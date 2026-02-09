@@ -27,5 +27,7 @@ def create_assignment(
 
 @router.get("/")
 def list_assignments():
-    response = supabase.table("assignments").select("*").execute()
+    response = supabase.table("assignments_view").select("*").execute()
     return response.data
+
+

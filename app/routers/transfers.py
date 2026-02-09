@@ -27,5 +27,7 @@ def create_transfer(
 
 @router.get("/")
 def list_transfers():
-    response = supabase.table("transfers").select("*").execute()
+    response = supabase.table("transfers_view").select("*").execute()
     return response.data
+
+

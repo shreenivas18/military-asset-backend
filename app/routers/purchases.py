@@ -27,5 +27,10 @@ def create_purchase(
 
 @router.get("/")
 def list_purchases():
-    response = supabase.table("purchases").select("*").execute()
+    response = supabase.table("purchases_view").select("*").execute()
     return response.data
+
+
+
+
+
